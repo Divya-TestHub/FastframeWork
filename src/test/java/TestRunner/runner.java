@@ -6,7 +6,9 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-        features = "src/test/resources/features",
+        features = "src/test/java/features",
+        tags = "@Swiggy",
+        dryRun = false,
         glue = {"stepDefinitions"},
         plugin = {"pretty", "html:target/cucumber-report.html"},
         monochrome = true
